@@ -1,0 +1,9 @@
+**Yêu cầu:** Hãy tạo một ứng dụng web cây thông Noel tương tác, lung linh và mượt mà (60fps)  (gồm HTML, CSS và JavaScript/Canvas) với các yêu cầu chi tiết sau:
+
+> 1. **Giao diện & Bối cảnh:** Nền trời đêm mùa đông tối màu (`radial-gradient` xanh đen đậm) để làm nổi bật ánh sáng. Phía dưới gốc cây có các hộp quà nhiều màu sắc (rung nhẹ hoặc tương tác khi di chuột vào).
+> 2. **Cấu trúc 3D giả lập (Canvas Particle):** Tạo cây thông Noel hình nón từ hàng nghìn hạt sáng (particles) và quả châu xếp theo đường xoắn ốc.
+> 3. **Hiệu ứng xuất hiện (Drawing Animation):** Khi mới tải trang, cây thông không hiện ra ngay mà sẽ được "vẽ" dần dần từ gốc lên đến đỉnh theo hình xoắn ốc. Các bóng đèn/quả châu nảy nhẹ ra, và cuối cùng ngôi sao trên đỉnh bùng sáng.
+> 4. **Chuyển động xoay tròn 3D (Auto-rotate):** Cây thông tự động xoay tròn chậm rãi quanh trục thẳng đứng. Có tính toán chiều sâu (perspective): các hạt ở phía trước to và sáng rõ hơn, các hạt ở phía sau nhỏ và mờ hơn. Cho phép người dùng kéo chuột để xoay nhanh/đảo chiều hoặc tạm dừng.
+> 5. **Đèn LED & Ngôi sao:** Các bóng đèn nhiều màu (đỏ, vàng, xanh, tím, cam) có hiệu ứng tỏa sáng (glow) và nhấp nháy lệch pha nhau (dùng hàm `sin()`). Ngôi sao vàng kim trên đỉnh có hiệu ứng lấp lánh và phát ra tia sáng hào quang.
+> 6. **Tuyết rơi (Snowfall):** Lớp tuyết rơi phía sau và phía trước với kích thước, độ mờ và tốc độ rơi khác nhau (parallax), có chao đảo nhẹ theo gió.
+> 7. **Tương tác & Âm thanh:** Di chuột qua tán cây làm các hạt sáng dạt nhẹ hoặc lấp lánh hơn; click vào cây để bắn pháo hoa nhỏ hoặc đổi chế độ đèn. Thêm một nút nhỏ ở góc màn hình để bật/tắt nhạc nền Giáng sinh hoặc phát lại hiệu ứng vẽ cây; nhạc nền được đặt trong audio/nastelbom-merry-christmas-645547.mp3
