@@ -29,7 +29,7 @@ body,
 button,
 a,
 [role="button"] {
-  cursor: url("../assets/cursor/tay_meo_cursor.png"), auto;
+  cursor: url("../assets/cursor/tay_meo_cursor.cur"), auto;
 }
 
 
